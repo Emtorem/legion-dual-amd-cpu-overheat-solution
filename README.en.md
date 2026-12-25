@@ -1,6 +1,8 @@
-# Legion Dual-AMD Platform Notes (R9000K 2022 · R9 6900HX + RX 6850M XT)
+# Lenovo Legion Dual-AMD Platform CPU Abnormal Overheating Solution (with Configuration)
 
 [中文](README.md) | **English**
+
+Test machine: Lenovo Legion R9000K 2022 (R9 6900HX + RX 6850M XT)
 
 > Personal test notes, not affiliated with Lenovo. Applies to the Lenovo Legion R9000K 2022 (82UH / Legion 7 16ARHA7, R9 6900HX + RX 6850M XT) and similar dual-AMD Legion platforms. Anything marked as a "guess" has not been confirmed at the firmware level; treat it as a hypothesis.
 

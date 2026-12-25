@@ -1,6 +1,8 @@
-# Legion 双 A 平台使用笔记（R9000K 2022 · R9 6900HX + RX 6850M XT）
+# 联想拯救者双 A 平台 CPU 异常发热问题解决方案（含配置）
 
 **中文** | [English](README.en.md)
+
+测试机型：Lenovo Legion R9000K 2022（R9 6900HX + RX 6850M XT）
 
 > 个人实测笔记，非联想官方。适用于 Lenovo Legion R9000K 2022（82UH / Legion 7 16ARHA7，R9 6900HX + RX 6850M XT）这类双 AMD 平台。标注「猜想」的内容未经固件层证实，仅供参考。
 
